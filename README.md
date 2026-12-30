@@ -1,2 +1,2 @@
 # python-journey
-My Python and DSA learning journey
+My PYTHON and DSA learning journey
